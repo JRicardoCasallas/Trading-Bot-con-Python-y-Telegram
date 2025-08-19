@@ -6,8 +6,8 @@ import yfinance as yf
 # === CONFIGURACIONES ===
 TICKER = "IBM"          # Acción a analizar
 INTERVALO = "15m"       # Intervalo de velas: 1m, 5m, 15m, 30m, 1h, 1d, etc.
-TOKEN_TELEGRAM = "7551322075:AAFBWvG63yn72VEMr3JyGyu3veh_YuaPSjw"   # Token de tu bot
-CHAT_ID = "7024285787"  # Chat ID donde enviará las alertas
+TOKEN_TELEGRAM = "7551322075:AFBWvG63yn72VEMr3JyGyu3veh_YuaPSj"   # Token de tu bot
+CHAT_ID = "70228587"  # Chat ID donde enviará las alertas
 
 # Crear objeto del bot de Telegram
 bot = telegram.Bot(token=TOKEN_TELEGRAM)
