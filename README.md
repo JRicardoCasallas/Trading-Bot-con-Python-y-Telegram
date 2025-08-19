@@ -1,6 +1,6 @@
 # 🤖 Trading Bot con Python y Telegram
 
-Este proyecto es un bot que analiza los datos de una acción en **Yahoo Finance** y envía alertas de **compra** o **venta** a un chat de **Telegram** usando la API del bot.
+🤖 Bot de trading en Python que envía señales de compra/venta a Telegram usando Yahoo Finance 📈
 
 ## 🚀 Tecnologías utilizadas
 - Python 3.10+
