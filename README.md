@@ -15,6 +15,7 @@ Clona el repositorio y entra en la carpeta del proyecto:
 ```bash
 git clone https://github.com/TU-USUARIO/trading-bot.git
 cd trading-bot
+Para correr el proyecto utilizar el comando: streamlit run app.py
 ```
 
 Crea un entorno virtual (opcional pero recomendado):
